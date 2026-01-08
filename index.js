@@ -1,5 +1,4 @@
 // ============================
-// SCIC-12 Assignment 7 Solutions
 // All 10 JavaScript Problems
 // ============================
 
